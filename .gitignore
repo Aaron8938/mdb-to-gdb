@@ -1,0 +1,16 @@
+# WorkBuddy 本地记忆文件
+.workbuddy/
+
+# 日志文件
+convert_log.txt
+
+# 临时 XML 工作空间文档
+*_temp_xmlworkspace.xml
+
+# Python 缓存
+*.pyc
+__pycache__/
+
+# 测试输出
+*.gdb/
+*.mdb
